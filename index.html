@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manojkumar | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1b;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #101a30;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #243653;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: radial-gradient(circle at 80% 30%, #142c50, #080d1b 60%);
+}
+
+.home h1 {
+    font-size: clamp(35px, 6vw, 55px);
+}
+
+.home h1 span {
+    color: #00e5ff;
+}
+
+.home h2 {
+    color: #aab8d0;
+    margin: 12px 0;
+}
+
+.home p {
+    max-width: 600px;
+    color: #b9c5d8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #00d9f5;
+    color: #07111f;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+h2.title {
+    color: #00e5ff;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #c1cce0;
+    max-width: 850px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #142139;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #253d60;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00e5ff;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #c1cce0;
+}
+
+.skill {
+    margin-bottom: 18px;
+}
+
+.skill p {
+    margin-bottom: 6px;
+}
+
+.bar {
+    height: 9px;
+    background: #263650;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: #00e5ff;
+    border-radius: 10px;
+}
+
+.contact form {
+    max-width: 600px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background: #142139;
+    color: white;
+    border: 1px solid #344b6c;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #00e5ff;
+}
+
+button {
+    padding: 12px 25px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background: #101a30;
+    text-align: center;
+    padding: 20px;
+    color: #aab8d0;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MANOJ.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+    <h2>Hello, Welcome to My Portfolio!</h2>
+    <h1>I'm <span>M. Manojkumar</span></h1>
+    <h2>Cyber Security Student</h2>
+    <p>
+        I am a Computer Science and Cyber Security student
+        interested in technology, programming and web development.
+        I enjoy learning new skills and creating innovative projects.
+    </p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2 class="title">About Me</h2>
+    <p>
+        My name is M. Manojkumar. I am pursuing Computer Science
+        and Engineering in Cyber Security at Prathyusha Engineering
+        College. I am interested in web development, programming
+        and cybersecurity. My goal is to improve my technical
+        knowledge and develop useful real-world applications.
+    </p>
+
+    <div class="details">
+        <div class="card">
+            <h3>Name</h3>
+            <p>M. Manojkumar</p>
+        </div>
+        <div class="card">
+            <h3>Department</h3>
+            <p>CSE - Cyber Security</p>
+        </div>
+        <div class="card">
+            <h3>College</h3>
+            <p>Prathyusha Engineering College</p>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="title">Education</h2>
+    <div class="details">
+        <div class="card">
+            <h3>Engineering</h3>
+            <p>Prathyusha Engineering College</p>
+            <p>CSE - Cyber Security</p>
+            <p>Currently Pursuing</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="skill">
+        <p>HTML5</p>
+        <div class="bar"><div class="fill" style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>CSS3</p>
+        <div class="bar"><div class="fill" style="width:70%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><div class="fill" style="width:50%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Python</p>
+        <div class="bar"><div class="fill" style="width:60%"></div></div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="title">My Projects</h2>
+
+    <div class="details">
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A responsive personal website created using
+                HTML5 and CSS3 to showcase my profile and skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>
+                A learning project concept for managing
+                student information and academic records.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Password Strength Checker</h3>
+            <p>
+                A project concept to understand password
+                security and strength evaluation.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="title">Contact Me</h2>
+
+    <div class="card">
+        <h3>M. Manojkumar</h3>
+        <p>Department: CSE - Cyber Security</p>
+        <p>College: Prathyusha Engineering College</p>
+        <p>Email: manojkumarmanoj6862@gmail.com</p>
+        <p>Phone: 9032646324</p>
+    </div>
+
+    <br>
+    <h3>Send Me a Message</h3>
+
+    <form id="contactForm">
+        <input type="text" id="name"
+            placeholder="Your Name" required>
+
+        <input type="email" id="email"
+            placeholder="Your Email" required>
+
+        <textarea id="message" rows="5"
+            placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 M. Manojkumar | Personal Portfolio Website</p>
+    <p>Designed using HTML5, CSS3 and JavaScript</p>
+</footer>
+
+<script>
+document.getElementById("contactForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    // Replace with your actual email address
+    const myEmail = "YOUR_EMAIL@gmail.com";
+
+    const subject = encodeURIComponent(
+        "Portfolio Contact from " + name
+    );
+
+    const body = encodeURIComponent(
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\nMessage: " + message
+    );
+
+    window.location.href =
+        "mailto:" + myEmail +
+        "?subject=" + subject +
+        "&body=" + body;
+});
+</script>
+
+</body>
+</html>
